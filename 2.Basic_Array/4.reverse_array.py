@@ -9,6 +9,9 @@ def rev(n, arr):
     return revarr
 # print(rev(n, arr))
 # print(rev(6, [1,2,1,1,5,1]))
+
+
+
 # method - 2
 def rev2(n, arr):
     left = 0
